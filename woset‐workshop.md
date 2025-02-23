@@ -1,5 +1,5 @@
-Welcome to the woset-workshop wiki!
-
+[Welcome to the woset-workshop wiki!
+](https://github.com/barionleg/woset-workshop/wiki/Home/)
 
 https://barionleg.github.io/woset-workshop/PDFs/2020/a17.pdf
 
