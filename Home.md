@@ -1,4 +1,4 @@
-[Welcome to the abc wiki!
+[Welcome to the abc-berkeley wiki!
 ](https://github.com/barionleg/abc-berkeley/wiki/Home/)
 
 https://barionleg.github.io/abc-berkeley/src/misc/bzlib/manualII.html
